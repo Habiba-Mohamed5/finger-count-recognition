@@ -1,4 +1,4 @@
-# Finger Count Recognition
+# FingerTally
 
 Count the fingers a hand is holding up, from a webcam or a photo, using
 MediaPipe hand landmarks and a small set of geometry rules.
